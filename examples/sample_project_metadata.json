@@ -1,0 +1,157 @@
+{
+  "_note": "Example structure only - not real retrieval data. Generated as an onboarding/testing template for Academic Paper Finder & Downloader.",
+  "project": {
+    "id": 1,
+    "name": "Reinforcement Learning Literature Review",
+    "description": "Core RL papers for Chapter 2",
+    "output_directory": "data/projects/rl-lit-review",
+    "created_at": "2026-11-20T08:00:00Z",
+    "updated_at": "2026-11-30T09:15:00Z"
+  },
+  "generated_at": "2026-11-30T09:15:00Z",
+  "generator": "Academic Paper Finder & Downloader v1.0.0",
+  "author_credit": "Hamid Yarali (حمید یارعلی)",
+  "summary": {
+    "total_references": 10,
+    "successfully_downloaded": 6,
+    "already_existed": 1,
+    "paywalled": 1,
+    "metadata_only": 1,
+    "not_found": 0,
+    "requires_review": 1,
+    "download_failed": 0,
+    "retrieval_percentage": 70.0,
+    "providers_queried": 12,
+    "total_processing_time_seconds": 184.5,
+    "total_downloaded_size_bytes": 24300000
+  },
+  "successful_downloads": [
+    {
+      "reference_id": 1,
+      "title": "Q-learning",
+      "authors": [
+        "Watkins, Christopher J. C. H.",
+        "Dayan, Peter"
+      ],
+      "year": 1992,
+      "journal": "Machine Learning",
+      "doi": "10.1007/BF00992698",
+      "downloaded_filename": "Watkins_1992_Q-learning.pdf",
+      "file_path": "data/downloads/1992/Watkins_1992_Q-learning.pdf",
+      "file_size_bytes": 1245000,
+      "source_repository": "openalex",
+      "original_download_url": "https://example-oa-repository.org/sample/watkins1992.pdf",
+      "article_version": "published_version",
+      "license": "unknown",
+      "retrieval_timestamp": "2026-11-30T09:01:12Z",
+      "matching_confidence": 98,
+      "sha256_checksum": "EXAMPLE0000000000000000000000000000000000000000000000000000AA",
+      "validation_result": "passed"
+    },
+    {
+      "reference_id": 2,
+      "title": "Human-level control through deep reinforcement learning",
+      "authors": [
+        "Mnih, Volodymyr",
+        "Kavukcuoglu, Koray",
+        "Silver, David",
+        "et al."
+      ],
+      "year": 2015,
+      "journal": "Nature",
+      "doi": "10.1038/nature14236",
+      "downloaded_filename": "Mnih_2015_Human-level_control_through_deep_reinforcement_learning.pdf",
+      "file_path": "data/downloads/2015/Mnih_2015_Human-level_control_through_deep_reinforcement_learning.pdf",
+      "file_size_bytes": 3120000,
+      "source_repository": "europe_pmc",
+      "original_download_url": "https://example-oa-repository.org/sample/mnih2015.pdf",
+      "article_version": "accepted_manuscript",
+      "license": "unknown",
+      "retrieval_timestamp": "2026-11-30T09:02:47Z",
+      "matching_confidence": 99,
+      "sha256_checksum": "EXAMPLE0000000000000000000000000000000000000000000000000000BB",
+      "validation_result": "passed"
+    }
+  ],
+  "unsuccessful_downloads": [
+    {
+      "reference_id": 9,
+      "title": "Language Models are Few-Shot Learners",
+      "authors": [
+        "Brown, Tom",
+        "et al."
+      ],
+      "year": 2020,
+      "doi": null,
+      "sources_searched": [
+        "openalex",
+        "unpaywall",
+        "crossref",
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "metadata_found": true,
+      "authorized_fulltext_found": false,
+      "failure_reason": "PAYWALLED",
+      "api_errors": [],
+      "alternative_source_links": [
+        "https://example-publisher.org/landing-page/brown2020"
+      ],
+      "recommended_next_action": "Check institutional access or an author-archived preprint copy.",
+      "requires_manual_review": false
+    },
+    {
+      "reference_id": 10,
+      "title": "An overview of duplicate detection methods in bibliographic databases",
+      "authors": [
+        "Alipour, S."
+      ],
+      "year": 2021,
+      "doi": null,
+      "sources_searched": [
+        "openalex",
+        "crossref",
+        "semantic_scholar"
+      ],
+      "metadata_found": false,
+      "authorized_fulltext_found": false,
+      "failure_reason": "MANUAL_REVIEW_REQUIRED",
+      "api_errors": [],
+      "alternative_source_links": [],
+      "recommended_next_action": "Unpublished manuscript; verify details manually with the author or institution.",
+      "requires_manual_review": true
+    }
+  ],
+  "provider_statistics": [
+    {
+      "provider": "openalex",
+      "records_discovered": 9,
+      "successful_downloads": 4,
+      "errors": 0
+    },
+    {
+      "provider": "unpaywall",
+      "records_discovered": 6,
+      "successful_downloads": 2,
+      "errors": 0
+    },
+    {
+      "provider": "arxiv",
+      "records_discovered": 2,
+      "successful_downloads": 1,
+      "errors": 0
+    },
+    {
+      "provider": "europe_pmc",
+      "records_discovered": 3,
+      "successful_downloads": 1,
+      "errors": 0
+    },
+    {
+      "provider": "core",
+      "records_discovered": 1,
+      "successful_downloads": 0,
+      "errors": 1
+    }
+  ]
+}

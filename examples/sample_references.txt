@@ -1,0 +1,44 @@
+Sample Reference List (Mixed Citation Styles)
+================================================
+This file demonstrates the kind of plain-text bibliography that can be imported into
+Academic Paper Finder & Downloader. Entries intentionally mix APA and IEEE styles, and
+some entries include a DOI while others do not, to show how the Reference Extraction
+Engine handles both cases.
+
+1. Watkins, C. J. C. H., & Dayan, P. (1992). Q-learning. Machine Learning, 8(3-4), 279-292.
+   https://doi.org/10.1007/BF00992698
+
+2. Mnih, V., Kavukcuoglu, K., Silver, D., Rusu, A. A., Veness, J., Bellemare, M. G., Graves, A.,
+   Riedmiller, M., Fidjeland, A. K., Ostrovski, G., Petersen, S., Beattie, C., Sadik, A.,
+   Antonoglou, I., King, H., Kumaran, D., Wierstra, D., Legg, S., & Hassabis, D. (2015).
+   Human-level control through deep reinforcement learning. Nature, 518(7540), 529-533.
+   https://doi.org/10.1038/nature14236
+
+3. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., &
+   Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing
+   Systems, 30. https://doi.org/10.48550/arXiv.1706.03762
+
+4. K. He, X. Zhang, S. Ren and J. Sun, "Deep Residual Learning for Image Recognition," 2016 IEEE
+   Conference on Computer Vision and Pattern Recognition (CVPR), Las Vegas, NV, USA, 2016,
+   pp. 770-778, doi: 10.1109/CVPR.2016.90.
+
+5. J. Devlin, M. Chang, K. Lee and K. Toutanova, "BERT: Pre-training of Deep Bidirectional
+   Transformers for Language Understanding," Proceedings of NAACL-HLT 2019, Minneapolis, MN,
+   USA, 2019, pp. 4171-4186.
+
+6. Smith, J. A., & Zhang, L. (2024). Deep learning approaches for remote sensing image
+   classification: A survey. Journal of Remote Sensing Applications, 12(2), 101-134.
+
+7. Rezaei, M., & Ahmadi, F. (2023). Transformer-based architectures for medical image
+   segmentation in low-resource settings. International Journal of Medical Informatics, 45(1),
+   33-52. https://doi.org/10.1016/j.ijmedinf.2023.01.004
+
+8. Okafor, P. (2022). Federated learning for privacy-preserving healthcare analytics: Challenges
+   and opportunities. In Proceedings of the International Conference on Health Informatics
+   (pp. 210-219).
+
+9. T. Brown et al., "Language Models are Few-Shot Learners," Advances in Neural Information
+   Processing Systems, vol. 33, 2020, pp. 1877-1901.
+
+10. Alipour, S. (2021). An overview of duplicate detection methods in bibliographic databases.
+    Unpublished manuscript, Department of Computer Science.
