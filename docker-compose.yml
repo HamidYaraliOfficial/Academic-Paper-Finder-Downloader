@@ -1,0 +1,32 @@
+# ============================================================================
+# Academic Paper Finder & Downloader - docker-compose.yml
+# Author / Creator: Hamid Yarali (حمید یارعلی)
+# Optional: the primary supported workflow is the scripts/ install/run scripts.
+# ============================================================================
+
+services:
+  academic-paper-finder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: academic-paper-finder:1.0.0
+    container_name: academic-paper-finder
+    restart: unless-stopped
+    ports:
+      - "8765:8765"
+    environment:
+      - APP_HOST=0.0.0.0
+      - APP_PORT=8765
+      - DEFAULT_LANGUAGE=fa
+      - DEFAULT_THEME=light
+      - UNPAYWALL_EMAIL=your_email@example.com
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
