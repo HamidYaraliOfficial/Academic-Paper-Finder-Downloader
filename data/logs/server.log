@@ -1,0 +1,1499 @@
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Serving frontend static files from G:\New folder (13)\academic-paper-finder\frontend\dist
+INFO:     Started server process [18904]
+INFO:     Waiting for application startup.
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Ensured data directory exists: G:\New folder (13)\academic-paper-finder\data\database
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Ensured data directory exists: G:\New folder (13)\academic-paper-finder\data\projects
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Ensured data directory exists: G:\New folder (13)\academic-paper-finder\data\downloads
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Ensured data directory exists: G:\New folder (13)\academic-paper-finder\data\reports
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Ensured data directory exists: G:\New folder (13)\academic-paper-finder\data\logs
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Ensured data directory exists: G:\New folder (13)\academic-paper-finder\data\cache
+2026-11-30 09:59:23 | INFO     | academic_paper_finder.main | Database initialized at sqlite:///G:\New folder (13)\academic-paper-finder\data\database\app.db
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:10849 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4593 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4593 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:5163 - "GET /assets/index-DJLJE_aq.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:9621 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:5163 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9003 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4593 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5163 - "GET /api/reports/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/summary HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 7321) - "WebSocket /ws/downloads/7cf499d3-d5fc-4b55-b502-b6d932f3af7c" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6124 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3216 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12019 - "POST /api/downloads/stop-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12019 - "POST /api/downloads/stop-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12019 - "POST /api/downloads/stop-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12019 - "POST /api/downloads/stop-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12019 - "GET /downloads HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:12019 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 2607) - "WebSocket /ws/downloads/7cf499d3-d5fc-4b55-b502-b6d932f3af7c" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:12019 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:5511 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11542 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12920 - "POST /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12920 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1038/nphys3272': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fnphys3272?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3098822.3098834': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3098822.3098834?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1137/S0895480100377428': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1137%2FS0895480100377428?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-030-25510-7_12': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-030-25510-7_12?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 2923) - "WebSocket /ws/downloads/7cf499d3-d5fc-4b55-b502-b6d932f3af7c" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6664 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8500 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3133956.3133982': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3133956.3133982?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Crossref rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:1342 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13303 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6429 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1856 - "GET /api/reports/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1856 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1856 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6429 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1038/s41586-020-03093-8': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fs41586-020-03093-8?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+INFO:     ('127.0.0.1', 6665) - "WebSocket /ws/downloads/7cf499d3-d5fc-4b55-b502-b6d932f3af7c" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:10471 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2223 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10471 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2223 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2223 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10303 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 5837) - "WebSocket /ws/downloads/7cf499d3-d5fc-4b55-b502-b6d932f3af7c" [accepted]
+INFO:     connection open
+Unpaywall search_by_doi failed for '10.1007/978-3-319-70694-8_15': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-319-70694-8_15?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+INFO:     127.0.0.1:10303 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2223 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:9068 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10471 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10471 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9068 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 4990) - "WebSocket /ws/downloads/7cf499d3-d5fc-4b55-b502-b6d932f3af7c" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:5204 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12285 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:7577 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7577 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7577 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2615 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/qce65121.2025.00184': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fqce65121.2025.00184?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/11681878_14': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F11681878_14?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1023/A:1014852026591': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1023%2FA%3A1014852026591?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/1536414.1536440': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F1536414.1536440?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:2641 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6826 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-0-387-21617-1': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-0-387-21617-1?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/116825.116852': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F116825.116852?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/NCA51143.2020.9306691': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FNCA51143.2020.9306691?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:5702 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5702 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5702 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10350 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7981 - "GET /references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7981 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:5142 - "GET /assets/index-DJLJE_aq.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:3244 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:5142 - "GET /logo.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5142 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5142 - "GET /api/projects/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1446 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9643 - "GET /api/downloads?project_id=7cf499d3-d5fc-4b55-b502-b6d932f3af7c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6987 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1534 - "GET /api/reports/7cf499d3-d5fc-4b55-b502-b6d932f3af7c/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1534 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13726 - "POST /api/projects HTTP/1.1" 201 Created
+INFO:     127.0.0.1:13726 - "POST /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references/import HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13726 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5716 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10780 - "POST /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10780 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1038/nphys3272': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fnphys3272?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 12310) - "WebSocket /ws/downloads/2ea3dddb-6091-4934-a889-d7c20042636a" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14396 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10118 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3098822.3098834': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3098822.3098834?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-030-25510-7_12': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-030-25510-7_12?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3133956.3133982': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3133956.3133982?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1038/s41586-020-03093-8': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fs41586-020-03093-8?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Europe PMC search failed for 'TITLE:"ESSENTIAL chen"': 
+Unpaywall search_by_doi failed for '10.1007/978-3-319-70694-8_15': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-319-70694-8_15?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/qce65121.2025.00184': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fqce65121.2025.00184?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/NCA51143.2020.9306691': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FNCA51143.2020.9306691?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Europe PMC search failed for 'DOI:"10.1109/NCA51143.2020.9306691"': 
+Europe PMC search failed for 'TITLE:"ESSENTIAL gouveia"': 
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/comst.2022.3233793': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fcomst.2022.3233793?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/IEEESTD.2018.8585421': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FIEEESTD.2018.8585421?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/3548606.3560609': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3548606.3560609?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/2486001.2486019': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2486001.2486019?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Europe PMC search failed for 'DOI:"10.1145/2486001.2486019"': 
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1038/s41586-022-04623-2': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fs41586-022-04623-2?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     connection closed
+INFO:     127.0.0.1:10364 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7244 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.cosrev.2021.100419': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cosrev.2021.100419?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Europe PMC search failed for 'TITLE:"ESSENTIAL kadian"': 
+Unpaywall search_by_doi failed for '10.1109/JSAC.2011.111002': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FJSAC.2011.111002?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+INFO:     127.0.0.1:4739 - "GET /references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4739 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:11174 - "GET /assets/index-DJLJE_aq.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:10709 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:11174 - "GET /logo.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11174 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11174 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11174 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8487 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1813 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1813 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4353 - "POST /api/providers/custom HTTP/1.1" 201 Created
+INFO:     127.0.0.1:4353 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4353 - "POST /api/providers/4739fc3f-de8b-4021-bddb-43f124eff5d2/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4353 - "POST /api/providers/4739fc3f-de8b-4021-bddb-43f124eff5d2/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4353 - "POST /api/providers/4739fc3f-de8b-4021-bddb-43f124eff5d2/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12997 - "POST /api/providers/4739fc3f-de8b-4021-bddb-43f124eff5d2/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7220 - "POST /api/providers/custom HTTP/1.1" 201 Created
+INFO:     127.0.0.1:7220 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7220 - "POST /api/providers/d56851a3-6fa2-4b78-9a3b-ffd04523229d/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7220 - "POST /api/providers/d56851a3-6fa2-4b78-9a3b-ffd04523229d/test HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 3121) - "WebSocket /ws/downloads/2ea3dddb-6091-4934-a889-d7c20042636a" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:10357 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3711 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:10357 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3711 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 7833) - "WebSocket /ws/downloads/2ea3dddb-6091-4934-a889-d7c20042636a" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:10357 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3711 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:10357 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3711 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 7510) - "WebSocket /ws/downloads/2ea3dddb-6091-4934-a889-d7c20042636a" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:12918 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2349 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:12918 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2349 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2349 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3122 - "GET /api/reports/2ea3dddb-6091-4934-a889-d7c20042636a/provider-statistics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12593 - "GET /api/reports/2ea3dddb-6091-4934-a889-d7c20042636a/details HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12918 - "GET /api/reports/2ea3dddb-6091-4934-a889-d7c20042636a/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12918 - "GET /api/local-library HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12918 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3122 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2349 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12918 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12593 - "GET /api/reports/2ea3dddb-6091-4934-a889-d7c20042636a/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12593 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3300 - "POST /api/projects HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:2636 - "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2636 - "GET /projects/new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2636 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2636 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2793 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12122 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2636 - "GET /api/reports/2ea3dddb-6091-4934-a889-d7c20042636a/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2636 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2636 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13602 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2636 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2977 - "POST /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2977 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1007/978-3-030-25510-7_12': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-030-25510-7_12?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:9948 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4572 - "GET /api/projects/2ea3dddb-6091-4934-a889-d7c20042636a/references HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 2263) - "WebSocket /ws/downloads/2ea3dddb-6091-4934-a889-d7c20042636a" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:9948 - "GET /api/downloads?project_id=2ea3dddb-6091-4934-a889-d7c20042636a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4572 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7003 - "POST /api/downloads/4fe8cea9-b264-4b45-a642-181659216c22/retry HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-030-25510-7_12': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-030-25510-7_12?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:8885 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8885 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11467 - "POST /api/projects HTTP/1.1" 201 Created
+INFO:     127.0.0.1:11467 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/import HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8129 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11467 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4271 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4271 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1038/nphys3272': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fnphys3272?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 5411) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6356 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14653 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3098822.3098834': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3098822.3098834?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:5364 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9656 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-030-25510-7_12': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-030-25510-7_12?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     ('127.0.0.1', 14029) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14749 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11844 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:1168 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11077 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3133956.3133982': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3133956.3133982?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1038/s41586-020-03093-8': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fs41586-020-03093-8?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-319-70694-8_15': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-319-70694-8_15?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     ('127.0.0.1', 1981) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6425 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12268 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/qce65121.2025.00184': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fqce65121.2025.00184?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/NCA51143.2020.9306691': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FNCA51143.2020.9306691?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/comst.2022.3233793': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fcomst.2022.3233793?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/IEEESTD.2018.8585421': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FIEEESTD.2018.8585421?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3548606.3560609': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3548606.3560609?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/2486001.2486019': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2486001.2486019?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1038/s41586-022-04623-2': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fs41586-022-04623-2?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:5903 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8939 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.cosrev.2021.100419': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cosrev.2021.100419?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 12530) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:3338 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3946 - "GET /api/projects HTTP/1.1" 200 OK
+Crossref rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:6144 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2209 - "GET /api/projects HTTP/1.1" 200 OK
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+Network error downloading https://repositorio.upch.edu.pe/bitstream/20.500.12866/10162/3/Efecto_LopezVasquez_Maria.pdf: All connection attempts failed
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/JSAC.2011.111002': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FJSAC.2011.111002?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+INFO:     ('127.0.0.1', 11806) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:8159 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:8159 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9412 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10259 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10259 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.jnca.2024.104072': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.jnca.2024.104072?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 4180) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:10650 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3228 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:10650 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3228 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 7011) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:7197 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2785 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/MilCIS.2015.7348942': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FMilCIS.2015.7348942?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/sisy67000.2025.11205415': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fsisy67000.2025.11205415?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-030-44223-1_5': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-030-44223-1_5?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/mcom.010.2400001': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fmcom.010.2400001?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/comst.2024.3399612': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fcomst.2024.3399612?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/JIOT.2024.3416733': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FJIOT.2024.3416733?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1007/978-3-031-51583-5_4': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-031-51583-5_4?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.eswa.2024.124982': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.eswa.2024.124982?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3098822.3098853': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3098822.3098853?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-030-83098-4': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-030-83098-4?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/CCST.2019.8888419': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FCCST.2019.8888419?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:14734 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13491 - "GET /api/projects HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1145/2602204.2602216': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2602204.2602216?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/JIOT.2021.3079510': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FJIOT.2021.3079510?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     ('127.0.0.1', 11876) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6878 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6654 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:10680 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12456 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10680 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12456 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/CSF.2017.23': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FCSF.2017.23?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:8548 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2244 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8548 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2244 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8548 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 3167) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:2244 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8548 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:2244 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8548 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6002 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6002 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s10462-023-10437-z': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs10462-023-10437-z?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tnsm.2024.3357316': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftnsm.2024.3357316?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+INFO:     127.0.0.1:12104 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2379 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 2196) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:12104 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2379 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1364/ofc.2025.tu2d.4': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1364%2Fofc.2025.tu2d.4?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:13957 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14514 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/qcnc64685.2025.00108': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fqcnc64685.2025.00108?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1007/978-3-031-15979-4_16': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-031-15979-4_16?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tnsm.2023.3287936': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftnsm.2023.3287936?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/jsac.2025.3528811': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fjsac.2025.3528811?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     ('127.0.0.1', 4736) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6697 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13632 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1364/jocn.553657': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1364%2Fjocn.553657?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1109/jlt.2024.3445732': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fjlt.2024.3445732?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     connection closed
+INFO:     127.0.0.1:7097 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5578 - "GET /api/providers HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:5578 - "GET /downloads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5578 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:5578 - "GET /assets/index-DJLJE_aq.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:1722 - "GET /assets/index-DecCHMYx.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:5578 - "GET /logo.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5578 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 11383) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:5578 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:9242 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5578 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.jnca.2024.103927': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.jnca.2024.103927?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 1995) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:10574 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11474 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1364/jocn.546587': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1364%2Fjocn.546587?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+Network error downloading https://orbilu.uni.lu/bitstream/10993/67110/1/__SoK__Is_Proof_of_Useful_Work_really_Useful_.pdf: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)
+Unpaywall search_by_doi failed for '10.1109/jsac.2025.3528814': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fjsac.2025.3528814?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tifs.2025.3550061': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftifs.2025.3550061?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s10288-019-00424-y': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs10288-019-00424-y?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tnet.2024.3393841': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftnet.2024.3393841?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:9436 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2161 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11056 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11056 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1016/j.jnca.2024.103981': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.jnca.2024.103981?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:11435 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11435 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 13451) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:7451 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11435 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:7451 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11435 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1109/COMST.2025.3568637': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FCOMST.2025.3568637?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/ipccc59868.2024.10850437': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fipccc59868.2024.10850437?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1016/j.cose.2023.103661': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cose.2023.103661?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1016/j.eswa.2023.121000': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.eswa.2023.121000?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1364/prj.519909': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1364%2Fprj.519909?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3387514.3405858': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3387514.3405858?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+INFO:     ('127.0.0.1', 13905) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:3485 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7110 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1038/nature10012': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fnature10012?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/host64725.2025.11050056': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fhost64725.2025.11050056?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref search_by_title failed for 'USEFUL karabulut': 
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tifs.2023.3263631': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftifs.2023.3263631?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref search_by_title failed for 'USEFUL kim': 
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.comnet.2024.110810': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comnet.2024.110810?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:3195 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7798 - "GET /api/projects HTTP/1.1" 200 OK
+Crossref search_by_title failed for 'USEFUL li': 
+Unpaywall search_by_doi failed for '10.1364/prj.506960': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1364%2Fprj.506960?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s11227-024-06471-5': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs11227-024-06471-5?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 8600) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:4859 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5839 - "GET /api/projects HTTP/1.1" 200 OK
+Crossref search_by_title failed for 'USEFUL lin': 
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.future.2024.07.006': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.future.2024.07.006?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3726301.3732296': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3726301.3732296?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:6309 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6215 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12362 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12362 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.23919/tma58422.2023.10199052': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.23919%2Ftma58422.2023.10199052?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 4762) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:5866 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1163 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.comnet.2023.109648': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comnet.2023.109648?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/qcnc64685.2025.00021': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fqcnc64685.2025.00021?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1038/nature14236': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1038%2Fnature14236?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Refusing to download unsafe URL 'Darbandi, A., Brockmann, G., Ni, S., & Kriegel, M. (2024). Energy scheduling strategy for energy hubs  using reinforcement learning approach. Elsevier. Disponible en https://pdf.sciencedirectassets.  com/312002/1-s2.0-S2352710224X00157/1-s2.0-S2352710224025981/main.pdf': Scheme '' is not allowed; only http/https are permitted
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/MSP.2018.3761723': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FMSP.2018.3761723?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Crossref search_by_title failed for 'USEFUL mosca': 
+INFO:     connection closed
+INFO:     127.0.0.1:10028 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4886 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 5826) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:2108 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10539 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:2108 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10539 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 14068) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:10294 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6047 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:14449 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9252 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.cose.2024.103716': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cose.2024.103716?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1109/jiot.2025.3565265': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fjiot.2025.3565265?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     ('127.0.0.1', 11630) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:2125 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7726 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tdsc.2024.3417853': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftdsc.2024.3417853?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tifs.2025.3539943': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftifs.2025.3539943?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/icc51166.2024.10622607': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ficc51166.2024.10622607?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3708821.3710837': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3708821.3710837?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1145/2508859.2516684': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2508859.2516684?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+DataCite search failed for 'USEFUL shin': Server error '503 Service Unavailable' for url 'https://api.datacite.org/dois?query=USEFUL%20shin&page%5Bsize%5D=5'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1016/j.comnet.2025.111356': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comnet.2025.111356?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:10452 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10643 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10452 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10643 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 9244) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:10452 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10643 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:10643 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10452 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10643 - "GET /api/projects HTTP/1.1" 200 OK
+DataCite search failed for 'USEFUL tian': 
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3152434.3152441': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3152434.3152441?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+DataCite search_by_doi failed for '10.1145/3152434.3152441': Server error '503 Service Unavailable' for url 'https://api.datacite.org/dois/10.1145%2F3152434.3152441'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+Semantic Scholar rate limit reached for title search.
+DataCite search failed for 'USEFUL valadarsky': Server error '503 Service Unavailable' for url 'https://api.datacite.org/dois?query=USEFUL%20valadarsky&page%5Bsize%5D=5'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.cose.2023.103652': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cose.2023.103652?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+DataCite search failed for 'USEFUL wabi': Server error '503 Service Unavailable' for url 'https://api.datacite.org/dois?query=USEFUL%20wabi&page%5Bsize%5D=5'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+INFO:     127.0.0.1:6650 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8601 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 8178) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6650 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8601 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:6650 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8601 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4079 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4079 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1109/tifs.2024.3402155': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftifs.2024.3402155?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1016/j.comnet.2025.111224': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comnet.2025.111224?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1016/j.cose.2024.103713': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cose.2024.103713?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1016/j.asoc.2024.111895': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.asoc.2024.111895?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/twc.2024.3395624': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftwc.2024.3395624?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1016/j.ress.2026.112417': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.ress.2026.112417?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.comnet.2026.112331': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comnet.2026.112331?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/TON.2026.3670142': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FTON.2026.3670142?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.cose.2024.103821': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cose.2024.103821?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1002/nem.70018': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1002%2Fnem.70018?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 2747) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:12581 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11631 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:1929 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14416 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1929 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3651890.3672237': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3651890.3672237?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/ACCESS.2020.3022862': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FACCESS.2020.3022862?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3703447': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3703447?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/icton62926.2024.10648124': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ficton62926.2024.10648124?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/3319535.3363229': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3319535.3363229?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 1058) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:7044 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2163 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:11521 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7596 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10548 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10548 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1140/epjqt/s40507-026-00463-5': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1140%2Fepjqt%2Fs40507-026-00463-5?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1049/qtc2.70017': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1049%2Fqtc2.70017?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/csf61375.2024.00050': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fcsf61375.2024.00050?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3341302.3342069': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3341302.3342069?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 3711) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14763 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5862 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.23919/ondm61578.2024.10582687': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.23919%2Fondm61578.2024.10582687?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.comcom.2025.108156': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comcom.2025.108156?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/COMST.2015.2494502': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FCOMST.2015.2494502?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s10462-026-11519-4': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs10462-026-11519-4?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/COMST.2022.3144219': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FCOMST.2022.3144219?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/978-3-031-30589-4_15': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-031-30589-4_15?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3664476.3669974': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3664476.3669974?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1145/3355369.3355596': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3355369.3355596?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tqe.2025.3567322': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftqe.2025.3567322?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1007/s42484-026-00379-4': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs42484-026-00379-4?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:10367 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3886 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10367 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 1669) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:11642 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1761 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:11642 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1761 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2043 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2043 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.52202/075280-1634': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.52202%2F075280-1634?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/ACCESS.2020.3022633': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FACCESS.2020.3022633?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.comnet.2022.109329': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comnet.2022.109329?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.cose.2014.05.011': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.cose.2014.05.011?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:5309 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12021 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1007/978-3-319-76578-5_7': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2F978-3-319-76578-5_7?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     ('127.0.0.1', 8440) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:5309 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12021 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5309 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14407 - "GET /api/projects HTTP/1.1" 200 OK
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+INFO:     127.0.0.1:12107 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9027 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9027 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1126/sciadv.aav2372': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1126%2Fsciadv.aav2372?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1126/sciadv.abe7953': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1126%2Fsciadv.abe7953?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/3651890.3672231': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3651890.3672231?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1186/s42400-026-00579-2': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1186%2Fs42400-026-00579-2?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1016/j.comnet.2024.110350': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.comnet.2024.110350?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s42484-024-00163-2': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs42484-024-00163-2?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3785665': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3785665?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/ets56758.2023.10174000': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fets56758.2023.10174000?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s13389-025-00375-7': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs13389-025-00375-7?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/2619239.2626307': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2619239.2626307?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 1154) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:9364 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14203 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:3923 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9830 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11499 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11499 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s11416-022-00435-0': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs11416-022-00435-0?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3689939.3695785': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3689939.3695785?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/2619239.2626314': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2619239.2626314?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1016/j.ijforecast.2019.04.014': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.ijforecast.2019.04.014?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+INFO:     127.0.0.1:14133 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4662 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 3755) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14133 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4662 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1016/j.ijforecast.2021.11.013': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.ijforecast.2021.11.013?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3402192': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3402192?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1109/mnet.2025.3540705': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fmnet.2025.3540705?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/3651890.3672242': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3651890.3672242?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+INFO:     connection closed
+INFO:     127.0.0.1:2052 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13605 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2052 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3718958.3750508': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3718958.3750508?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s11128-025-04870-y': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs11128-025-04870-y?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1016/j.future.2025.108062': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.future.2025.108062?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3431832.3431838': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3431832.3431838?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.jai.2024.02.003': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.jai.2024.02.003?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3457904': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3457904?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 4226) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:3674 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9891 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:3674 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9891 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9891 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3674 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9891 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4476 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4476 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1117/12.2593297': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1117%2F12.2593297?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+INFO:     ('127.0.0.1', 7337) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:2233 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10665 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:2233 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10665 - "GET /api/projects HTTP/1.1" 200 OK
+Timeout downloading https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11699/116990B/Quantum-machine-learning-for-intrusion-detection-of-distributed-denial-of/10.1117/12.2593297.pdf: 
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1007/s10462-025-11147-4': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs10462-025-11147-4?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 12648) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:5128 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4233 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/2342356.2342427': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2342356.2342427?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.17487/RFC6811': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.17487%2FRFC6811?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.17487/RFC7383': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.17487%2FRFC7383?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/COMST.2025.3632870': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FCOMST.2025.3632870?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.23919/tma66427.2025.11097008': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.23919%2Ftma66427.2025.11097008?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1145/3372297.3423350': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3372297.3423350?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/COMST.2015.2453114': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FCOMST.2015.2453114?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.5220/0006639801080116': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.5220%2F0006639801080116?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1109/access.2023.3251649': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Faccess.2023.3251649?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:7086 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13790 - "GET /api/projects HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1016/j.engappai.2024.109143': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.engappai.2024.109143?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1140/epjqt/s40507-025-00459-7': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1140%2Fepjqt%2Fs40507-025-00459-7?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1109/tits.2026.3662626': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftits.2026.3662626?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3624354.3630585': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3624354.3630585?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     ('127.0.0.1', 9474) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14414 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4581 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:9515 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3667 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8935 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8935 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1145/3664476.3664515': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3664476.3664515?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1016/j.procs.2021.12.135': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.procs.2021.12.135?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/OJCOMS.2022.3197811': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2FOJCOMS.2022.3197811?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3731599.3767547': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3731599.3767547?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/access.2023.3347914': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Faccess.2023.3347914?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 10213) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6142 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2754 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1140/epjqt/s40507-024-00275-5': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1140%2Fepjqt%2Fs40507-024-00275-5?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+INFO:     connection closed
+INFO:     127.0.0.1:3550 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11917 - "GET /api/projects HTTP/1.1" 200 OK
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/2785956.2787497': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F2785956.2787497?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/jiot.2022.3167005': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Fjiot.2022.3167005?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+OpenAlex rate limit reached for title search.
+INFO:     127.0.0.1:6919 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12198 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 13806) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:6919 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12198 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3656296': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3656296?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1145/3718958.3750516': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3718958.3750516?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.fmre.2025.10.014': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.fmre.2025.10.014?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+INFO:     connection closed
+INFO:     127.0.0.1:8715 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13249 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1016/j.dcan.2022.02.006': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1016%2Fj.dcan.2022.02.006?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3718958.3750524': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3718958.3750524?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+Unpaywall search_by_doi failed for '10.1364/oe.570196': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1364%2Foe.570196?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+CORE API rate limit reached.
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 11299) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:7733 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3370 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1145/3544216.3544248': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3544216.3544248?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:6942 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2946 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9312 - "POST /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references/bulk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9312 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1145/3637528.3672007': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3637528.3672007?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1145/3098822.3098854': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3098822.3098854?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 1379) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14412 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2839 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tqe.2023.3271362': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftqe.2023.3271362?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+CORE API rate limit reached.
+INFO:     connection closed
+INFO:     127.0.0.1:4996 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8898 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+CORE API rate limit reached.
+Unpaywall search_by_doi failed for '10.1007/s10462-024-11076-8': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1007%2Fs10462-024-11076-8?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     ('127.0.0.1', 2139) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:9205 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14437 - "GET /api/projects HTTP/1.1" 200 OK
+Unpaywall search_by_doi failed for '10.1145/3452296.3472926': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1145%2F3452296.3472926?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+Semantic Scholar rate limit reached for DOI lookup.
+Semantic Scholar rate limit reached for title search.
+Crossref rate limit reached for title search.
+OpenAlex rate limit reached for title search.
+INFO:     connection closed
+INFO:     127.0.0.1:2370 - "GET /api/projects/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc/references HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7914 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2370 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7914 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 10221) - "WebSocket /ws/downloads/63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:2370 - "GET /api/downloads?project_id=63743bfc-ce3d-4bdc-b7b8-7c1ae81f86bc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7914 - "GET /api/projects HTTP/1.1" 200 OK
+Semantic Scholar rate limit reached for DOI lookup.
+Unpaywall search_by_doi failed for '10.1109/tqe.2026.3681202': Client error '422 Unprocessable Entity' for url 'https://api.unpaywall.org/v2/10.1109%2Ftqe.2026.3681202?email=your_email%40example.com'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422
+CORE API rate limit reached.
+Semantic Scholar rate limit reached for title search.
+OpenAlex rate limit reached for title search.
