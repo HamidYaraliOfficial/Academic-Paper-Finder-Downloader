@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface-light text-navy-900 antialiased dark:bg-surface-dark dark:text-navy-50;
+    font-feature-settings: 'tnum' 1;
+  }
+  ::selection {
+    @apply bg-accent-200 dark:bg-accent-700;
+  }
+}
+
+@layer utilities {
+  /* Numbers, DOIs and URLs must always render LTR even inside an RTL page
+     (PART 9). Apply this class to any span wrapping such tokens. */
+  .ltr-token {
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+  }
+
+  /* Icons that imply travel direction (chevrons/arrows) should mirror in RTL. */
+  .icon-flip {
+    transform: scaleX(1);
+  }
+  [dir='rtl'] .icon-flip {
+    transform: scaleX(-1);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-navy-200 dark:bg-navy-700;
+  }
+
+  .card {
+    @apply rounded-xl2 border border-navy-100/70 bg-surface-card shadow-card dark:border-navy-800 dark:bg-surface-dark-card dark:shadow-card-dark;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg bg-accent-600 font-medium text-white
+      transition-colors hover:bg-accent-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
